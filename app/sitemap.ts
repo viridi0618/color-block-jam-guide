@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { levels, levelRanges } from "@/lib/levels";
 import { siteUrl } from "@/lib/site-url";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-07-24");
   return [
